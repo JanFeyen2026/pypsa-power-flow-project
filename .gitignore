@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated outputs
+outputs/*.csv
+outputs/*.png
+outputs/hourly_voltage_profiles/
+
+# Keep empty outputs folder
+!outputs/.gitkeep
